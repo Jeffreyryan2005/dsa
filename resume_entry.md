@@ -1,0 +1,3 @@
+## Smart Route Planner (Graph-based Navigation System)
+
+Developed a comprehensive Smart Route Planner, a full-stack application demonstrating advanced data structures and algorithms for shortest path computation. Implemented and compared Dijkstra's (min-heap), A* (with tunable heuristic), Bidirectional Dijkstra, and a simplified Contraction Hierarchies algorithm. Engineered a clean, interactive user interface using Streamlit to visualize algorithm performance metrics including path, distance, nodes explored, and execution time. Designed a modular, production-ready codebase with robust error handling and efficient priority queue management, showcasing expertise in algorithm design, performance optimization, and full-stack development.
